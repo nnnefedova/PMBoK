@@ -1,0 +1,11 @@
+﻿country,program_id,indicator,value,unit,period,source_url,signal_type,limitations,checked_at
+RU,python,Вакансии с Python,17000.0,вакансий,2025-01/2025-09,https://www.cnews.ru/news/line/2025-09-23_tsifrovoj_razryv_kakie_it-navyki,SKILL,Данные hh.ru в публикации CNews; национальный сигнал. Региональные значения из той же статьи имеют другую базу; не суммировать.,2026-12-08
+RU,linux,Вакансии с Linux,20000.0,вакансий,2025-01/2025-09,https://www.cnews.ru/news/line/2025-09-23_tsifrovoj_razryv_kakie_it-navyki,SKILL,Данные hh.ru в публикации CNews; национальный сигнал.,2026-12-08
+RU,ds,Рост вакансий по анализу данных за 4 года,2.5,раз,2020–2024,https://skillbox.ru/media/code/spros-na-specialistov-po-analizu-dannyh-i-ml-v-rossii-vyros-v-30-raz-za-10-let/,SKILL_TREND,Исследование hh.ru за 2020–2024; исторический национальный сигнал. Анализ данных шире Data Science.,2026-12-08
+RU,ml,Рост вакансий по машинному обучению за 4 года,1.8,раз,2020–2024,https://skillbox.ru/media/code/spros-na-specialistov-po-analizu-dannyh-i-ml-v-rossii-vyros-v-30-raz-za-10-let/,SKILL_TREND,Исследование hh.ru за 2020–2024; исторический национальный сигнал.,2026-12-08
+RU,ai,Вакансии с требованием владения ИИ,9378.0,вакансий,2025-01/2025-02,https://hh.ru/article/kak-ii-menyaet-professii-i-komu-nuzhno-uchitsya-s-nim-rabotat,SKILL,"Все профессии, не только IT; общероссийский показатель.",2026-12-08
+KZ,python,Доля вакансий разработчиков среди IT,20.1,%,2025,https://hh.kz/article/34221,ROLE_PROXY,"Разработчики всех языков, не число вакансий Python.",2026-12-08
+KZ,ds,Доля вакансий дата-сайентистов среди IT,1.8,%,2025,https://hh.kz/article/34221,ROLE_PROXY,"Роль дата-сайентиста; прирост вакансий 110,6% год к году.",2026-12-08
+KZ,ml,Доля вакансий дата-сайентистов среди IT,1.8,%,2025,https://hh.kz/article/34221,ROLE_PROXY,Смежная роль; доля ML-инженеров отдельно неизвестна.,2026-12-08
+KZ,linux,Доля вакансий системных администраторов среди IT,6.5,%,2025,https://hh.kz/article/34221,ROLE_PROXY,"Все системные администраторы, не только Linux.",2026-12-08
+KZ,ai,Вакансии AI Engineer в авторской выборке,20.0,вакансий,2026-11-26,https://kai.kz/blogs/kto-takoy-ai-engineer/,SKILL_SAMPLE,"Авторский срез hh.kz: 20 инженерных вакансий после фильтрации, не полный рынок.",2026-12-08

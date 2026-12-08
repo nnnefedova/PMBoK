@@ -1,0 +1,26 @@
+{
+  "research_date": "2026-12-08",
+  "cells": 50,
+  "candidate_offers": 41,
+  "cells_with_candidates": 32,
+  "cells_without_candidates": 18,
+  "online_direct_fullprice_offers": 27,
+  "online_direct_normalized_academic_45m_offers": 13,
+  "proven_city_specific_3_provider_medians": 0,
+  "validated_forecasts": 0,
+  "forecast_status_coverage": {
+    "INSUFFICIENT_DATA": 50
+  },
+  "sources_per_city": {
+    "moscow": 5,
+    "spb": 9,
+    "kazan": 2,
+    "krasnoyarsk": 4,
+    "novosibirsk": 2,
+    "omsk": 4,
+    "ekaterinburg": 2,
+    "nizhny_novgorod": 4,
+    "astana": 3,
+    "almaty": 6
+  }
+}

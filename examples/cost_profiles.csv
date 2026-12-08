@@ -1,0 +1,4 @@
+market_id,program_id,audience,format,academic_hours,academic_hour_minutes,expected_students,group_capacity,fixed_costs,variable_cost_per_student,target_margin,currency,price_ceiling_per_hour,source_ref,observed_at,status
+RU-OMS,P01,Школьники,Очно,32,45,12,15,150000,2000,0.3,RUB,,DEMO internal assumption,2026-11-10,DEMO
+RU-MOW,P02,Студенты и взрослые,Онлайн,40,45,12,16,360000,5000,0.35,RUB,1100,DEMO internal assumption,2026-11-10,DEMO
+KZ-ALA,P01,Компании,Онлайн,24,45,20,25,450000,10000,0.4,KZT,,DEMO internal assumption,2026-11-10,DEMO

@@ -1,0 +1,46 @@
+region_name,program_name,competitor_name,price,duration,format,source,updated_at,data_status
+Omsk,Python,Demo Competitor 1,25000,12 weeks,Online,DEMO,2026-11-10,DEMO
+Omsk,Python,Demo Competitor 2,27000,12 weeks,Hybrid,DEMO,2026-11-10,DEMO
+Omsk,Python,Demo Competitor 3,29000,14 weeks,Online,DEMO,2026-11-10,DEMO
+Omsk,AI / ML,Demo Competitor 1,33000,16 weeks,Online,DEMO,2026-11-10,DEMO
+Omsk,AI / ML,Demo Competitor 2,35000,16 weeks,Hybrid,DEMO,2026-11-10,DEMO
+Omsk,AI / ML,Demo Competitor 3,38000,18 weeks,Online,DEMO,2026-11-10,DEMO
+Omsk,Unity,Demo Competitor 1,28000,14 weeks,Online,DEMO,2026-11-10,DEMO
+Omsk,Unity,Demo Competitor 2,30000,14 weeks,Hybrid,DEMO,2026-11-10,DEMO
+Omsk,Unity,Demo Competitor 3,32000,16 weeks,Online,DEMO,2026-11-10,DEMO
+Omsk,C++,Demo Competitor 1,30000,16 weeks,Online,DEMO,2026-11-10,DEMO
+Omsk,C++,Demo Competitor 2,32000,16 weeks,Hybrid,DEMO,2026-11-10,DEMO
+Omsk,C++,Demo Competitor 3,34000,18 weeks,Online,DEMO,2026-11-10,DEMO
+Omsk,Astronomy,Demo Competitor 1,17000,10 weeks,Online,DEMO,2026-11-10,DEMO
+Omsk,Astronomy,Demo Competitor 2,19000,10 weeks,Hybrid,DEMO,2026-11-10,DEMO
+Omsk,Astronomy,Demo Competitor 3,21000,12 weeks,Online,DEMO,2026-11-10,DEMO
+Kazan,Python,Demo Competitor 1,32000,12 weeks,Online,DEMO,2026-11-10,DEMO
+Kazan,Python,Demo Competitor 2,34000,12 weeks,Hybrid,DEMO,2026-11-10,DEMO
+Kazan,Python,Demo Competitor 3,36000,14 weeks,Online,DEMO,2026-11-10,DEMO
+Kazan,AI / ML,Demo Competitor 1,40000,16 weeks,Online,DEMO,2026-11-10,DEMO
+Kazan,AI / ML,Demo Competitor 2,42000,16 weeks,Hybrid,DEMO,2026-11-10,DEMO
+Kazan,AI / ML,Demo Competitor 3,44000,18 weeks,Online,DEMO,2026-11-10,DEMO
+Kazan,Unity,Demo Competitor 1,34000,14 weeks,Online,DEMO,2026-11-10,DEMO
+Kazan,Unity,Demo Competitor 2,36000,14 weeks,Hybrid,DEMO,2026-11-10,DEMO
+Kazan,Unity,Demo Competitor 3,38000,16 weeks,Online,DEMO,2026-11-10,DEMO
+Kazan,C++,Demo Competitor 1,36000,16 weeks,Online,DEMO,2026-11-10,DEMO
+Kazan,C++,Demo Competitor 2,38000,16 weeks,Hybrid,DEMO,2026-11-10,DEMO
+Kazan,C++,Demo Competitor 3,40000,18 weeks,Online,DEMO,2026-11-10,DEMO
+Kazan,Astronomy,Demo Competitor 1,22000,10 weeks,Online,DEMO,2026-11-10,DEMO
+Kazan,Astronomy,Demo Competitor 2,24000,10 weeks,Hybrid,DEMO,2026-11-10,DEMO
+Kazan,Astronomy,Demo Competitor 3,26000,12 weeks,Online,DEMO,2026-11-10,DEMO
+Novosibirsk,Python,Demo Competitor 1,30000,12 weeks,Online,DEMO,2026-11-10,DEMO
+Novosibirsk,Python,Demo Competitor 2,32000,12 weeks,Hybrid,DEMO,2026-11-10,DEMO
+Novosibirsk,Python,Demo Competitor 3,34000,14 weeks,Online,DEMO,2026-11-10,DEMO
+Novosibirsk,AI / ML,Demo Competitor 1,38000,16 weeks,Online,DEMO,2026-11-10,DEMO
+Novosibirsk,AI / ML,Demo Competitor 2,40000,16 weeks,Hybrid,DEMO,2026-11-10,DEMO
+Novosibirsk,AI / ML,Demo Competitor 3,42000,18 weeks,Online,DEMO,2026-11-10,DEMO
+Novosibirsk,Unity,Demo Competitor 1,32000,14 weeks,Online,DEMO,2026-11-10,DEMO
+Novosibirsk,Unity,Demo Competitor 2,34000,14 weeks,Hybrid,DEMO,2026-11-10,DEMO
+Novosibirsk,Unity,Demo Competitor 3,36000,16 weeks,Online,DEMO,2026-11-10,DEMO
+Novosibirsk,C++,Demo Competitor 1,34000,16 weeks,Online,DEMO,2026-11-10,DEMO
+Novosibirsk,C++,Demo Competitor 2,36000,16 weeks,Hybrid,DEMO,2026-11-10,DEMO
+Novosibirsk,C++,Demo Competitor 3,38000,18 weeks,Online,DEMO,2026-11-10,DEMO
+Novosibirsk,Astronomy,Demo Competitor 1,20000,10 weeks,Online,DEMO,2026-11-10,DEMO
+Novosibirsk,Astronomy,Demo Competitor 2,22000,10 weeks,Hybrid,DEMO,2026-11-10,DEMO
+Novosibirsk,Astronomy,Demo Competitor 3,24000,12 weeks,Online,DEMO,2026-11-10,DEMO

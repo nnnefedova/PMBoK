@@ -1,0 +1,13 @@
+market_id,program_id,audience,format,factor,observed_value,unit,score_0_100,scoring_method,source_url,source_ref,observed_at,status
+RU-OMS,P01,Школьники,Очно,demand,1800,illustrative search queries,90,DEMO illustrative benchmark; NOT empirically validated,,DEMO fixture,2026-11-10,DEMO
+RU-OMS,P01,Школьники,Очно,purchasing_power,87231,illustrative RUB/month,75,DEMO illustrative benchmark; NOT empirically validated,,DEMO fixture,2026-11-10,DEMO
+RU-OMS,P01,Школьники,Очно,industry_relevance,1,illustrative employers,30,DEMO illustrative benchmark; NOT empirically validated,,DEMO fixture,2026-11-10,DEMO
+RU-OMS,P01,Школьники,Очно,education_spending,22000,illustrative RUB/person/year,75,DEMO illustrative benchmark; NOT empirically validated,,DEMO fixture,2026-11-10,DEMO
+RU-MOW,P02,Студенты и взрослые,Онлайн,demand,720,illustrative requests,55,DEMO illustrative benchmark; NOT empirically validated,,DEMO fixture,2026-11-10,DEMO
+RU-MOW,P02,Студенты и взрослые,Онлайн,purchasing_power,180861,illustrative RUB/month,80,DEMO illustrative benchmark; NOT empirically validated,,DEMO fixture,2026-11-10,DEMO
+RU-MOW,P02,Студенты и взрослые,Онлайн,industry_relevance,20,illustrative employers,60,DEMO illustrative benchmark; NOT empirically validated,,DEMO fixture,2026-11-10,DEMO
+RU-MOW,P02,Студенты и взрослые,Онлайн,education_spending,35000,illustrative RUB/person/year,60,DEMO illustrative benchmark; NOT empirically validated,,DEMO fixture,2026-11-10,DEMO
+KZ-ALA,P01,Компании,Онлайн,demand,11,illustrative employer inquiries,82,DEMO illustrative benchmark; NOT empirically validated,,DEMO fixture,2026-11-10,DEMO
+KZ-ALA,P01,Компании,Онлайн,purchasing_power,610371,illustrative KZT/month,60,DEMO illustrative benchmark; NOT empirically validated,,DEMO fixture,2026-11-10,DEMO
+KZ-ALA,P01,Компании,Онлайн,industry_relevance,14,illustrative target employers,88,DEMO illustrative benchmark; NOT empirically validated,,DEMO fixture,2026-11-10,DEMO
+KZ-ALA,P01,Компании,Онлайн,education_spending,2000000,illustrative corporate training KZT/year,80,DEMO illustrative benchmark; NOT empirically validated,,DEMO fixture,2026-11-10,DEMO

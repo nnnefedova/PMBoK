@@ -1,0 +1,241 @@
+﻿market_id,program_id,audience,format,academic_hours,academic_hour_minutes,expected_students,group_capacity,fixed_costs,variable_cost_per_student,target_margin,currency,price_ceiling_per_hour,source_ref,observed_at,status,request_owner
+RU-MOW,P01,Школьники,Онлайн,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-MOW,P01,Школьники,Очно,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-MOW,P01,Студенты и взрослые,Онлайн,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-MOW,P01,Студенты и взрослые,Очно,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-MOW,P01,Компании,Онлайн,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-MOW,P01,Компании,Очно,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-MOW,P25,Школьники,Онлайн,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-MOW,P25,Школьники,Очно,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-MOW,P25,Студенты и взрослые,Онлайн,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-MOW,P25,Студенты и взрослые,Очно,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-MOW,P25,Компании,Онлайн,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-MOW,P25,Компании,Очно,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-MOW,P26,Школьники,Онлайн,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-MOW,P26,Школьники,Очно,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-MOW,P26,Студенты и взрослые,Онлайн,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-MOW,P26,Студенты и взрослые,Очно,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-MOW,P26,Компании,Онлайн,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-MOW,P26,Компании,Очно,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-MOW,P27,Школьники,Онлайн,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-MOW,P27,Школьники,Очно,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-MOW,P27,Студенты и взрослые,Онлайн,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-MOW,P27,Студенты и взрослые,Очно,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-MOW,P27,Компании,Онлайн,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-MOW,P27,Компании,Очно,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-MOW,P28,Школьники,Онлайн,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-MOW,P28,Школьники,Очно,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-MOW,P28,Студенты и взрослые,Онлайн,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-MOW,P28,Студенты и взрослые,Очно,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-MOW,P28,Компании,Онлайн,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-MOW,P28,Компании,Очно,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-SPB,P01,Школьники,Онлайн,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-SPB,P01,Школьники,Очно,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-SPB,P01,Студенты и взрослые,Онлайн,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-SPB,P01,Студенты и взрослые,Очно,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-SPB,P01,Компании,Онлайн,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-SPB,P01,Компании,Очно,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-SPB,P25,Школьники,Онлайн,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-SPB,P25,Школьники,Очно,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-SPB,P25,Студенты и взрослые,Онлайн,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-SPB,P25,Студенты и взрослые,Очно,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-SPB,P25,Компании,Онлайн,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-SPB,P25,Компании,Очно,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-SPB,P26,Школьники,Онлайн,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-SPB,P26,Школьники,Очно,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-SPB,P26,Студенты и взрослые,Онлайн,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-SPB,P26,Студенты и взрослые,Очно,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-SPB,P26,Компании,Онлайн,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-SPB,P26,Компании,Очно,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-SPB,P27,Школьники,Онлайн,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-SPB,P27,Школьники,Очно,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-SPB,P27,Студенты и взрослые,Онлайн,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-SPB,P27,Студенты и взрослые,Очно,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-SPB,P27,Компании,Онлайн,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-SPB,P27,Компании,Очно,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-SPB,P28,Школьники,Онлайн,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-SPB,P28,Школьники,Очно,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-SPB,P28,Студенты и взрослые,Онлайн,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-SPB,P28,Студенты и взрослые,Очно,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-SPB,P28,Компании,Онлайн,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-SPB,P28,Компании,Очно,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-KZN,P01,Школьники,Онлайн,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-KZN,P01,Школьники,Очно,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-KZN,P01,Студенты и взрослые,Онлайн,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-KZN,P01,Студенты и взрослые,Очно,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-KZN,P01,Компании,Онлайн,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-KZN,P01,Компании,Очно,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-KZN,P25,Школьники,Онлайн,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-KZN,P25,Школьники,Очно,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-KZN,P25,Студенты и взрослые,Онлайн,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-KZN,P25,Студенты и взрослые,Очно,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-KZN,P25,Компании,Онлайн,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-KZN,P25,Компании,Очно,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-KZN,P26,Школьники,Онлайн,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-KZN,P26,Школьники,Очно,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-KZN,P26,Студенты и взрослые,Онлайн,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-KZN,P26,Студенты и взрослые,Очно,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-KZN,P26,Компании,Онлайн,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-KZN,P26,Компании,Очно,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-KZN,P27,Школьники,Онлайн,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-KZN,P27,Школьники,Очно,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-KZN,P27,Студенты и взрослые,Онлайн,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-KZN,P27,Студенты и взрослые,Очно,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-KZN,P27,Компании,Онлайн,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-KZN,P27,Компании,Очно,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-KZN,P28,Школьники,Онлайн,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-KZN,P28,Школьники,Очно,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-KZN,P28,Студенты и взрослые,Онлайн,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-KZN,P28,Студенты и взрослые,Очно,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-KZN,P28,Компании,Онлайн,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-KZN,P28,Компании,Очно,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-KRS,P01,Школьники,Онлайн,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-KRS,P01,Школьники,Очно,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-KRS,P01,Студенты и взрослые,Онлайн,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-KRS,P01,Студенты и взрослые,Очно,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-KRS,P01,Компании,Онлайн,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-KRS,P01,Компании,Очно,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-KRS,P25,Школьники,Онлайн,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-KRS,P25,Школьники,Очно,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-KRS,P25,Студенты и взрослые,Онлайн,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-KRS,P25,Студенты и взрослые,Очно,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-KRS,P25,Компании,Онлайн,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-KRS,P25,Компании,Очно,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-KRS,P26,Школьники,Онлайн,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-KRS,P26,Школьники,Очно,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-KRS,P26,Студенты и взрослые,Онлайн,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-KRS,P26,Студенты и взрослые,Очно,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-KRS,P26,Компании,Онлайн,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-KRS,P26,Компании,Очно,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-KRS,P27,Школьники,Онлайн,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-KRS,P27,Школьники,Очно,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-KRS,P27,Студенты и взрослые,Онлайн,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-KRS,P27,Студенты и взрослые,Очно,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-KRS,P27,Компании,Онлайн,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-KRS,P27,Компании,Очно,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-KRS,P28,Школьники,Онлайн,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-KRS,P28,Школьники,Очно,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-KRS,P28,Студенты и взрослые,Онлайн,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-KRS,P28,Студенты и взрослые,Очно,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-KRS,P28,Компании,Онлайн,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-KRS,P28,Компании,Очно,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-NSK,P01,Школьники,Онлайн,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-NSK,P01,Школьники,Очно,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-NSK,P01,Студенты и взрослые,Онлайн,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-NSK,P01,Студенты и взрослые,Очно,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-NSK,P01,Компании,Онлайн,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-NSK,P01,Компании,Очно,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-NSK,P25,Школьники,Онлайн,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-NSK,P25,Школьники,Очно,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-NSK,P25,Студенты и взрослые,Онлайн,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-NSK,P25,Студенты и взрослые,Очно,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-NSK,P25,Компании,Онлайн,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-NSK,P25,Компании,Очно,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-NSK,P26,Школьники,Онлайн,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-NSK,P26,Школьники,Очно,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-NSK,P26,Студенты и взрослые,Онлайн,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-NSK,P26,Студенты и взрослые,Очно,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-NSK,P26,Компании,Онлайн,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-NSK,P26,Компании,Очно,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-NSK,P27,Школьники,Онлайн,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-NSK,P27,Школьники,Очно,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-NSK,P27,Студенты и взрослые,Онлайн,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-NSK,P27,Студенты и взрослые,Очно,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-NSK,P27,Компании,Онлайн,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-NSK,P27,Компании,Очно,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-NSK,P28,Школьники,Онлайн,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-NSK,P28,Школьники,Очно,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-NSK,P28,Студенты и взрослые,Онлайн,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-NSK,P28,Студенты и взрослые,Очно,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-NSK,P28,Компании,Онлайн,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-NSK,P28,Компании,Очно,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-OMS,P01,Школьники,Онлайн,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-OMS,P01,Школьники,Очно,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-OMS,P01,Студенты и взрослые,Онлайн,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-OMS,P01,Студенты и взрослые,Очно,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-OMS,P01,Компании,Онлайн,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-OMS,P01,Компании,Очно,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-OMS,P25,Школьники,Онлайн,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-OMS,P25,Школьники,Очно,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-OMS,P25,Студенты и взрослые,Онлайн,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-OMS,P25,Студенты и взрослые,Очно,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-OMS,P25,Компании,Онлайн,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-OMS,P25,Компании,Очно,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-OMS,P26,Школьники,Онлайн,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-OMS,P26,Школьники,Очно,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-OMS,P26,Студенты и взрослые,Онлайн,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-OMS,P26,Студенты и взрослые,Очно,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-OMS,P26,Компании,Онлайн,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-OMS,P26,Компании,Очно,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-OMS,P27,Школьники,Онлайн,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-OMS,P27,Школьники,Очно,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-OMS,P27,Студенты и взрослые,Онлайн,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-OMS,P27,Студенты и взрослые,Очно,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-OMS,P27,Компании,Онлайн,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-OMS,P27,Компании,Очно,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-OMS,P28,Школьники,Онлайн,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-OMS,P28,Школьники,Очно,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-OMS,P28,Студенты и взрослые,Онлайн,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-OMS,P28,Студенты и взрослые,Очно,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-OMS,P28,Компании,Онлайн,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+RU-OMS,P28,Компании,Очно,,,,,,,,RUB,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+KZ-ALA,P01,Школьники,Онлайн,,,,,,,,KZT,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+KZ-ALA,P01,Школьники,Очно,,,,,,,,KZT,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+KZ-ALA,P01,Студенты и взрослые,Онлайн,,,,,,,,KZT,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+KZ-ALA,P01,Студенты и взрослые,Очно,,,,,,,,KZT,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+KZ-ALA,P01,Компании,Онлайн,,,,,,,,KZT,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+KZ-ALA,P01,Компании,Очно,,,,,,,,KZT,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+KZ-ALA,P25,Школьники,Онлайн,,,,,,,,KZT,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+KZ-ALA,P25,Школьники,Очно,,,,,,,,KZT,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+KZ-ALA,P25,Студенты и взрослые,Онлайн,,,,,,,,KZT,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+KZ-ALA,P25,Студенты и взрослые,Очно,,,,,,,,KZT,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+KZ-ALA,P25,Компании,Онлайн,,,,,,,,KZT,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+KZ-ALA,P25,Компании,Очно,,,,,,,,KZT,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+KZ-ALA,P26,Школьники,Онлайн,,,,,,,,KZT,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+KZ-ALA,P26,Школьники,Очно,,,,,,,,KZT,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+KZ-ALA,P26,Студенты и взрослые,Онлайн,,,,,,,,KZT,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+KZ-ALA,P26,Студенты и взрослые,Очно,,,,,,,,KZT,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+KZ-ALA,P26,Компании,Онлайн,,,,,,,,KZT,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+KZ-ALA,P26,Компании,Очно,,,,,,,,KZT,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+KZ-ALA,P27,Школьники,Онлайн,,,,,,,,KZT,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+KZ-ALA,P27,Школьники,Очно,,,,,,,,KZT,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+KZ-ALA,P27,Студенты и взрослые,Онлайн,,,,,,,,KZT,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+KZ-ALA,P27,Студенты и взрослые,Очно,,,,,,,,KZT,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+KZ-ALA,P27,Компании,Онлайн,,,,,,,,KZT,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+KZ-ALA,P27,Компании,Очно,,,,,,,,KZT,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+KZ-ALA,P28,Школьники,Онлайн,,,,,,,,KZT,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+KZ-ALA,P28,Школьники,Очно,,,,,,,,KZT,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+KZ-ALA,P28,Студенты и взрослые,Онлайн,,,,,,,,KZT,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+KZ-ALA,P28,Студенты и взрослые,Очно,,,,,,,,KZT,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+KZ-ALA,P28,Компании,Онлайн,,,,,,,,KZT,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+KZ-ALA,P28,Компании,Очно,,,,,,,,KZT,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+KG-BSK,P01,Школьники,Онлайн,,,,,,,,KGS,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+KG-BSK,P01,Школьники,Очно,,,,,,,,KGS,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+KG-BSK,P01,Студенты и взрослые,Онлайн,,,,,,,,KGS,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+KG-BSK,P01,Студенты и взрослые,Очно,,,,,,,,KGS,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+KG-BSK,P01,Компании,Онлайн,,,,,,,,KGS,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+KG-BSK,P01,Компании,Очно,,,,,,,,KGS,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+KG-BSK,P25,Школьники,Онлайн,,,,,,,,KGS,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+KG-BSK,P25,Школьники,Очно,,,,,,,,KGS,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+KG-BSK,P25,Студенты и взрослые,Онлайн,,,,,,,,KGS,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+KG-BSK,P25,Студенты и взрослые,Очно,,,,,,,,KGS,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+KG-BSK,P25,Компании,Онлайн,,,,,,,,KGS,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+KG-BSK,P25,Компании,Очно,,,,,,,,KGS,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+KG-BSK,P26,Школьники,Онлайн,,,,,,,,KGS,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+KG-BSK,P26,Школьники,Очно,,,,,,,,KGS,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+KG-BSK,P26,Студенты и взрослые,Онлайн,,,,,,,,KGS,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+KG-BSK,P26,Студенты и взрослые,Очно,,,,,,,,KGS,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+KG-BSK,P26,Компании,Онлайн,,,,,,,,KGS,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+KG-BSK,P26,Компании,Очно,,,,,,,,KGS,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+KG-BSK,P27,Школьники,Онлайн,,,,,,,,KGS,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+KG-BSK,P27,Школьники,Очно,,,,,,,,KGS,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+KG-BSK,P27,Студенты и взрослые,Онлайн,,,,,,,,KGS,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+KG-BSK,P27,Студенты и взрослые,Очно,,,,,,,,KGS,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+KG-BSK,P27,Компании,Онлайн,,,,,,,,KGS,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+KG-BSK,P27,Компании,Очно,,,,,,,,KGS,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+KG-BSK,P28,Школьники,Онлайн,,,,,,,,KGS,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+KG-BSK,P28,Школьники,Очно,,,,,,,,KGS,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+KG-BSK,P28,Студенты и взрослые,Онлайн,,,,,,,,KGS,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+KG-BSK,P28,Студенты и взрослые,Очно,,,,,,,,KGS,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+KG-BSK,P28,Компании,Онлайн,,,,,,,,KGS,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист
+KG-BSK,P28,Компании,Очно,,,,,,,,KGS,,,,MISSING_INTERNAL_APPROVAL,PO/Финансы/методист

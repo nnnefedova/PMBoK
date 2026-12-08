@@ -1,0 +1,6 @@
+program_id,program_name,duration,group_capacity,expected_fill_rate,variable_cost_per_student,fixed_costs,target_margin,data_status
+P001,Python,12 weeks,20,0.75,12000,150000,0.30,DEMO
+P002,AI / ML,16 weeks,18,0.70,16000,220000,0.30,DEMO
+P003,Unity,14 weeks,16,0.65,14000,180000,0.30,DEMO
+P004,C++,16 weeks,15,0.60,15000,200000,0.30,DEMO
+P005,Astronomy,10 weeks,20,0.55,9000,110000,0.30,DEMO

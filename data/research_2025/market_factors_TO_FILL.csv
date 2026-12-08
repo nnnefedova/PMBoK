@@ -1,0 +1,961 @@
+﻿market_id,program_id,audience,format,factor,observed_value,unit,score_0_100,scoring_method,source_url,source_ref,observed_at,status,owner
+RU-MOW,P01,Школьники,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P01,Школьники,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P01,Школьники,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P01,Школьники,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P01,Школьники,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P01,Школьники,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P01,Школьники,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P01,Школьники,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P01,Студенты и взрослые,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P01,Студенты и взрослые,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P01,Студенты и взрослые,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P01,Студенты и взрослые,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P01,Студенты и взрослые,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P01,Студенты и взрослые,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P01,Студенты и взрослые,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P01,Студенты и взрослые,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P01,Компании,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P01,Компании,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P01,Компании,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P01,Компании,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P01,Компании,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P01,Компании,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P01,Компании,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P01,Компании,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P25,Школьники,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P25,Школьники,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P25,Школьники,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P25,Школьники,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P25,Школьники,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P25,Школьники,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P25,Школьники,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P25,Школьники,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P25,Студенты и взрослые,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P25,Студенты и взрослые,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P25,Студенты и взрослые,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P25,Студенты и взрослые,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P25,Студенты и взрослые,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P25,Студенты и взрослые,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P25,Студенты и взрослые,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P25,Студенты и взрослые,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P25,Компании,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P25,Компании,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P25,Компании,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P25,Компании,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P25,Компании,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P25,Компании,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P25,Компании,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P25,Компании,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P26,Школьники,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P26,Школьники,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P26,Школьники,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P26,Школьники,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P26,Школьники,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P26,Школьники,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P26,Школьники,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P26,Школьники,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P26,Студенты и взрослые,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P26,Студенты и взрослые,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P26,Студенты и взрослые,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P26,Студенты и взрослые,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P26,Студенты и взрослые,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P26,Студенты и взрослые,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P26,Студенты и взрослые,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P26,Студенты и взрослые,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P26,Компании,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P26,Компании,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P26,Компании,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P26,Компании,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P26,Компании,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P26,Компании,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P26,Компании,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P26,Компании,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P27,Школьники,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P27,Школьники,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P27,Школьники,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P27,Школьники,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P27,Школьники,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P27,Школьники,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P27,Школьники,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P27,Школьники,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P27,Студенты и взрослые,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P27,Студенты и взрослые,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P27,Студенты и взрослые,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P27,Студенты и взрослые,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P27,Студенты и взрослые,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P27,Студенты и взрослые,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P27,Студенты и взрослые,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P27,Студенты и взрослые,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P27,Компании,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P27,Компании,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P27,Компании,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P27,Компании,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P27,Компании,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P27,Компании,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P27,Компании,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P27,Компании,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P28,Школьники,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P28,Школьники,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P28,Школьники,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P28,Школьники,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P28,Школьники,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P28,Школьники,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P28,Школьники,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P28,Школьники,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P28,Студенты и взрослые,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P28,Студенты и взрослые,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P28,Студенты и взрослые,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P28,Студенты и взрослые,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P28,Студенты и взрослые,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P28,Студенты и взрослые,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P28,Студенты и взрослые,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P28,Студенты и взрослые,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P28,Компании,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P28,Компании,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P28,Компании,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P28,Компании,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P28,Компании,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P28,Компании,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P28,Компании,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-MOW,P28,Компании,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P01,Школьники,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P01,Школьники,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P01,Школьники,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P01,Школьники,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P01,Школьники,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P01,Школьники,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P01,Школьники,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P01,Школьники,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P01,Студенты и взрослые,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P01,Студенты и взрослые,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P01,Студенты и взрослые,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P01,Студенты и взрослые,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P01,Студенты и взрослые,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P01,Студенты и взрослые,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P01,Студенты и взрослые,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P01,Студенты и взрослые,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P01,Компании,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P01,Компании,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P01,Компании,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P01,Компании,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P01,Компании,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P01,Компании,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P01,Компании,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P01,Компании,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P25,Школьники,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P25,Школьники,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P25,Школьники,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P25,Школьники,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P25,Школьники,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P25,Школьники,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P25,Школьники,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P25,Школьники,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P25,Студенты и взрослые,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P25,Студенты и взрослые,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P25,Студенты и взрослые,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P25,Студенты и взрослые,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P25,Студенты и взрослые,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P25,Студенты и взрослые,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P25,Студенты и взрослые,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P25,Студенты и взрослые,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P25,Компании,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P25,Компании,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P25,Компании,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P25,Компании,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P25,Компании,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P25,Компании,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P25,Компании,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P25,Компании,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P26,Школьники,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P26,Школьники,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P26,Школьники,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P26,Школьники,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P26,Школьники,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P26,Школьники,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P26,Школьники,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P26,Школьники,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P26,Студенты и взрослые,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P26,Студенты и взрослые,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P26,Студенты и взрослые,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P26,Студенты и взрослые,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P26,Студенты и взрослые,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P26,Студенты и взрослые,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P26,Студенты и взрослые,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P26,Студенты и взрослые,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P26,Компании,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P26,Компании,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P26,Компании,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P26,Компании,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P26,Компании,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P26,Компании,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P26,Компании,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P26,Компании,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P27,Школьники,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P27,Школьники,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P27,Школьники,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P27,Школьники,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P27,Школьники,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P27,Школьники,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P27,Школьники,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P27,Школьники,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P27,Студенты и взрослые,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P27,Студенты и взрослые,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P27,Студенты и взрослые,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P27,Студенты и взрослые,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P27,Студенты и взрослые,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P27,Студенты и взрослые,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P27,Студенты и взрослые,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P27,Студенты и взрослые,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P27,Компании,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P27,Компании,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P27,Компании,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P27,Компании,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P27,Компании,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P27,Компании,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P27,Компании,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P27,Компании,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P28,Школьники,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P28,Школьники,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P28,Школьники,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P28,Школьники,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P28,Школьники,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P28,Школьники,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P28,Школьники,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P28,Школьники,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P28,Студенты и взрослые,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P28,Студенты и взрослые,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P28,Студенты и взрослые,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P28,Студенты и взрослые,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P28,Студенты и взрослые,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P28,Студенты и взрослые,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P28,Студенты и взрослые,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P28,Студенты и взрослые,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P28,Компании,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P28,Компании,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P28,Компании,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P28,Компании,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P28,Компании,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P28,Компании,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P28,Компании,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-SPB,P28,Компании,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P01,Школьники,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P01,Школьники,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P01,Школьники,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P01,Школьники,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P01,Школьники,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P01,Школьники,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P01,Школьники,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P01,Школьники,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P01,Студенты и взрослые,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P01,Студенты и взрослые,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P01,Студенты и взрослые,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P01,Студенты и взрослые,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P01,Студенты и взрослые,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P01,Студенты и взрослые,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P01,Студенты и взрослые,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P01,Студенты и взрослые,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P01,Компании,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P01,Компании,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P01,Компании,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P01,Компании,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P01,Компании,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P01,Компании,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P01,Компании,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P01,Компании,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P25,Школьники,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P25,Школьники,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P25,Школьники,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P25,Школьники,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P25,Школьники,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P25,Школьники,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P25,Школьники,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P25,Школьники,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P25,Студенты и взрослые,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P25,Студенты и взрослые,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P25,Студенты и взрослые,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P25,Студенты и взрослые,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P25,Студенты и взрослые,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P25,Студенты и взрослые,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P25,Студенты и взрослые,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P25,Студенты и взрослые,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P25,Компании,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P25,Компании,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P25,Компании,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P25,Компании,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P25,Компании,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P25,Компании,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P25,Компании,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P25,Компании,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P26,Школьники,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P26,Школьники,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P26,Школьники,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P26,Школьники,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P26,Школьники,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P26,Школьники,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P26,Школьники,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P26,Школьники,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P26,Студенты и взрослые,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P26,Студенты и взрослые,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P26,Студенты и взрослые,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P26,Студенты и взрослые,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P26,Студенты и взрослые,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P26,Студенты и взрослые,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P26,Студенты и взрослые,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P26,Студенты и взрослые,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P26,Компании,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P26,Компании,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P26,Компании,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P26,Компании,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P26,Компании,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P26,Компании,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P26,Компании,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P26,Компании,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P27,Школьники,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P27,Школьники,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P27,Школьники,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P27,Школьники,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P27,Школьники,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P27,Школьники,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P27,Школьники,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P27,Школьники,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P27,Студенты и взрослые,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P27,Студенты и взрослые,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P27,Студенты и взрослые,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P27,Студенты и взрослые,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P27,Студенты и взрослые,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P27,Студенты и взрослые,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P27,Студенты и взрослые,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P27,Студенты и взрослые,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P27,Компании,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P27,Компании,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P27,Компании,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P27,Компании,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P27,Компании,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P27,Компании,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P27,Компании,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P27,Компании,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P28,Школьники,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P28,Школьники,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P28,Школьники,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P28,Школьники,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P28,Школьники,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P28,Школьники,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P28,Школьники,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P28,Школьники,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P28,Студенты и взрослые,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P28,Студенты и взрослые,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P28,Студенты и взрослые,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P28,Студенты и взрослые,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P28,Студенты и взрослые,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P28,Студенты и взрослые,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P28,Студенты и взрослые,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P28,Студенты и взрослые,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P28,Компании,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P28,Компании,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P28,Компании,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P28,Компании,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P28,Компании,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P28,Компании,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P28,Компании,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KZN,P28,Компании,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P01,Школьники,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P01,Школьники,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P01,Школьники,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P01,Школьники,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P01,Школьники,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P01,Школьники,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P01,Школьники,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P01,Школьники,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P01,Студенты и взрослые,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P01,Студенты и взрослые,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P01,Студенты и взрослые,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P01,Студенты и взрослые,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P01,Студенты и взрослые,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P01,Студенты и взрослые,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P01,Студенты и взрослые,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P01,Студенты и взрослые,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P01,Компании,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P01,Компании,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P01,Компании,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P01,Компании,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P01,Компании,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P01,Компании,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P01,Компании,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P01,Компании,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P25,Школьники,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P25,Школьники,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P25,Школьники,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P25,Школьники,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P25,Школьники,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P25,Школьники,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P25,Школьники,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P25,Школьники,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P25,Студенты и взрослые,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P25,Студенты и взрослые,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P25,Студенты и взрослые,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P25,Студенты и взрослые,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P25,Студенты и взрослые,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P25,Студенты и взрослые,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P25,Студенты и взрослые,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P25,Студенты и взрослые,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P25,Компании,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P25,Компании,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P25,Компании,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P25,Компании,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P25,Компании,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P25,Компании,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P25,Компании,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P25,Компании,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P26,Школьники,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P26,Школьники,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P26,Школьники,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P26,Школьники,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P26,Школьники,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P26,Школьники,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P26,Школьники,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P26,Школьники,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P26,Студенты и взрослые,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P26,Студенты и взрослые,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P26,Студенты и взрослые,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P26,Студенты и взрослые,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P26,Студенты и взрослые,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P26,Студенты и взрослые,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P26,Студенты и взрослые,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P26,Студенты и взрослые,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P26,Компании,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P26,Компании,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P26,Компании,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P26,Компании,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P26,Компании,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P26,Компании,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P26,Компании,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P26,Компании,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P27,Школьники,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P27,Школьники,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P27,Школьники,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P27,Школьники,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P27,Школьники,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P27,Школьники,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P27,Школьники,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P27,Школьники,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P27,Студенты и взрослые,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P27,Студенты и взрослые,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P27,Студенты и взрослые,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P27,Студенты и взрослые,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P27,Студенты и взрослые,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P27,Студенты и взрослые,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P27,Студенты и взрослые,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P27,Студенты и взрослые,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P27,Компании,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P27,Компании,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P27,Компании,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P27,Компании,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P27,Компании,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P27,Компании,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P27,Компании,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P27,Компании,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P28,Школьники,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P28,Школьники,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P28,Школьники,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P28,Школьники,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P28,Школьники,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P28,Школьники,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P28,Школьники,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P28,Школьники,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P28,Студенты и взрослые,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P28,Студенты и взрослые,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P28,Студенты и взрослые,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P28,Студенты и взрослые,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P28,Студенты и взрослые,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P28,Студенты и взрослые,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P28,Студенты и взрослые,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P28,Студенты и взрослые,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P28,Компании,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P28,Компании,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P28,Компании,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P28,Компании,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P28,Компании,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P28,Компании,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P28,Компании,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-KRS,P28,Компании,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P01,Школьники,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P01,Школьники,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P01,Школьники,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P01,Школьники,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P01,Школьники,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P01,Школьники,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P01,Школьники,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P01,Школьники,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P01,Студенты и взрослые,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P01,Студенты и взрослые,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P01,Студенты и взрослые,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P01,Студенты и взрослые,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P01,Студенты и взрослые,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P01,Студенты и взрослые,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P01,Студенты и взрослые,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P01,Студенты и взрослые,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P01,Компании,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P01,Компании,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P01,Компании,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P01,Компании,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P01,Компании,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P01,Компании,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P01,Компании,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P01,Компании,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P25,Школьники,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P25,Школьники,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P25,Школьники,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P25,Школьники,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P25,Школьники,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P25,Школьники,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P25,Школьники,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P25,Школьники,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P25,Студенты и взрослые,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P25,Студенты и взрослые,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P25,Студенты и взрослые,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P25,Студенты и взрослые,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P25,Студенты и взрослые,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P25,Студенты и взрослые,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P25,Студенты и взрослые,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P25,Студенты и взрослые,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P25,Компании,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P25,Компании,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P25,Компании,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P25,Компании,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P25,Компании,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P25,Компании,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P25,Компании,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P25,Компании,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P26,Школьники,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P26,Школьники,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P26,Школьники,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P26,Школьники,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P26,Школьники,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P26,Школьники,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P26,Школьники,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P26,Школьники,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P26,Студенты и взрослые,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P26,Студенты и взрослые,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P26,Студенты и взрослые,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P26,Студенты и взрослые,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P26,Студенты и взрослые,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P26,Студенты и взрослые,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P26,Студенты и взрослые,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P26,Студенты и взрослые,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P26,Компании,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P26,Компании,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P26,Компании,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P26,Компании,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P26,Компании,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P26,Компании,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P26,Компании,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P26,Компании,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P27,Школьники,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P27,Школьники,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P27,Школьники,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P27,Школьники,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P27,Школьники,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P27,Школьники,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P27,Школьники,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P27,Школьники,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P27,Студенты и взрослые,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P27,Студенты и взрослые,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P27,Студенты и взрослые,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P27,Студенты и взрослые,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P27,Студенты и взрослые,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P27,Студенты и взрослые,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P27,Студенты и взрослые,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P27,Студенты и взрослые,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P27,Компании,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P27,Компании,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P27,Компании,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P27,Компании,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P27,Компании,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P27,Компании,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P27,Компании,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P27,Компании,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P28,Школьники,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P28,Школьники,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P28,Школьники,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P28,Школьники,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P28,Школьники,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P28,Школьники,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P28,Школьники,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P28,Школьники,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P28,Студенты и взрослые,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P28,Студенты и взрослые,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P28,Студенты и взрослые,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P28,Студенты и взрослые,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P28,Студенты и взрослые,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P28,Студенты и взрослые,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P28,Студенты и взрослые,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P28,Студенты и взрослые,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P28,Компании,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P28,Компании,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P28,Компании,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P28,Компании,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P28,Компании,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P28,Компании,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P28,Компании,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-NSK,P28,Компании,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P01,Школьники,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P01,Школьники,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P01,Школьники,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P01,Школьники,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P01,Школьники,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P01,Школьники,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P01,Школьники,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P01,Школьники,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P01,Студенты и взрослые,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P01,Студенты и взрослые,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P01,Студенты и взрослые,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P01,Студенты и взрослые,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P01,Студенты и взрослые,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P01,Студенты и взрослые,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P01,Студенты и взрослые,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P01,Студенты и взрослые,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P01,Компании,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P01,Компании,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P01,Компании,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P01,Компании,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P01,Компании,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P01,Компании,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P01,Компании,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P01,Компании,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P25,Школьники,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P25,Школьники,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P25,Школьники,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P25,Школьники,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P25,Школьники,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P25,Школьники,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P25,Школьники,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P25,Школьники,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P25,Студенты и взрослые,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P25,Студенты и взрослые,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P25,Студенты и взрослые,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P25,Студенты и взрослые,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P25,Студенты и взрослые,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P25,Студенты и взрослые,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P25,Студенты и взрослые,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P25,Студенты и взрослые,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P25,Компании,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P25,Компании,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P25,Компании,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P25,Компании,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P25,Компании,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P25,Компании,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P25,Компании,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P25,Компании,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P26,Школьники,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P26,Школьники,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P26,Школьники,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P26,Школьники,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P26,Школьники,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P26,Школьники,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P26,Школьники,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P26,Школьники,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P26,Студенты и взрослые,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P26,Студенты и взрослые,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P26,Студенты и взрослые,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P26,Студенты и взрослые,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P26,Студенты и взрослые,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P26,Студенты и взрослые,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P26,Студенты и взрослые,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P26,Студенты и взрослые,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P26,Компании,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P26,Компании,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P26,Компании,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P26,Компании,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P26,Компании,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P26,Компании,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P26,Компании,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P26,Компании,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P27,Школьники,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P27,Школьники,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P27,Школьники,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P27,Школьники,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P27,Школьники,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P27,Школьники,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P27,Школьники,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P27,Школьники,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P27,Студенты и взрослые,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P27,Студенты и взрослые,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P27,Студенты и взрослые,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P27,Студенты и взрослые,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P27,Студенты и взрослые,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P27,Студенты и взрослые,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P27,Студенты и взрослые,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P27,Студенты и взрослые,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P27,Компании,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P27,Компании,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P27,Компании,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P27,Компании,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P27,Компании,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P27,Компании,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P27,Компании,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P27,Компании,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P28,Школьники,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P28,Школьники,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P28,Школьники,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P28,Школьники,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P28,Школьники,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P28,Школьники,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P28,Школьники,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P28,Школьники,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P28,Студенты и взрослые,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P28,Студенты и взрослые,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P28,Студенты и взрослые,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P28,Студенты и взрослые,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P28,Студенты и взрослые,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P28,Студенты и взрослые,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P28,Студенты и взрослые,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P28,Студенты и взрослые,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P28,Компании,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P28,Компании,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P28,Компании,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P28,Компании,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P28,Компании,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P28,Компании,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P28,Компании,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+RU-OMS,P28,Компании,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P01,Школьники,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P01,Школьники,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P01,Школьники,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P01,Школьники,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P01,Школьники,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P01,Школьники,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P01,Школьники,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P01,Школьники,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P01,Студенты и взрослые,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P01,Студенты и взрослые,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P01,Студенты и взрослые,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P01,Студенты и взрослые,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P01,Студенты и взрослые,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P01,Студенты и взрослые,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P01,Студенты и взрослые,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P01,Студенты и взрослые,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P01,Компании,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P01,Компании,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P01,Компании,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P01,Компании,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P01,Компании,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P01,Компании,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P01,Компании,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P01,Компании,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P25,Школьники,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P25,Школьники,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P25,Школьники,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P25,Школьники,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P25,Школьники,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P25,Школьники,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P25,Школьники,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P25,Школьники,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P25,Студенты и взрослые,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P25,Студенты и взрослые,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P25,Студенты и взрослые,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P25,Студенты и взрослые,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P25,Студенты и взрослые,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P25,Студенты и взрослые,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P25,Студенты и взрослые,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P25,Студенты и взрослые,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P25,Компании,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P25,Компании,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P25,Компании,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P25,Компании,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P25,Компании,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P25,Компании,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P25,Компании,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P25,Компании,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P26,Школьники,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P26,Школьники,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P26,Школьники,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P26,Школьники,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P26,Школьники,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P26,Школьники,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P26,Школьники,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P26,Школьники,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P26,Студенты и взрослые,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P26,Студенты и взрослые,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P26,Студенты и взрослые,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P26,Студенты и взрослые,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P26,Студенты и взрослые,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P26,Студенты и взрослые,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P26,Студенты и взрослые,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P26,Студенты и взрослые,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P26,Компании,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P26,Компании,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P26,Компании,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P26,Компании,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P26,Компании,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P26,Компании,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P26,Компании,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P26,Компании,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P27,Школьники,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P27,Школьники,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P27,Школьники,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P27,Школьники,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P27,Школьники,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P27,Школьники,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P27,Школьники,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P27,Школьники,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P27,Студенты и взрослые,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P27,Студенты и взрослые,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P27,Студенты и взрослые,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P27,Студенты и взрослые,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P27,Студенты и взрослые,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P27,Студенты и взрослые,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P27,Студенты и взрослые,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P27,Студенты и взрослые,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P27,Компании,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P27,Компании,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P27,Компании,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P27,Компании,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P27,Компании,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P27,Компании,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P27,Компании,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P27,Компании,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P28,Школьники,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P28,Школьники,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P28,Школьники,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P28,Школьники,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P28,Школьники,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P28,Школьники,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P28,Школьники,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P28,Школьники,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P28,Студенты и взрослые,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P28,Студенты и взрослые,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P28,Студенты и взрослые,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P28,Студенты и взрослые,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P28,Студенты и взрослые,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P28,Студенты и взрослые,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P28,Студенты и взрослые,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P28,Студенты и взрослые,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P28,Компании,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P28,Компании,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P28,Компании,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P28,Компании,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P28,Компании,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P28,Компании,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P28,Компании,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KZ-ALA,P28,Компании,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P01,Школьники,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P01,Школьники,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P01,Школьники,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P01,Школьники,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P01,Школьники,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P01,Школьники,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P01,Школьники,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P01,Школьники,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P01,Студенты и взрослые,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P01,Студенты и взрослые,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P01,Студенты и взрослые,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P01,Студенты и взрослые,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P01,Студенты и взрослые,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P01,Студенты и взрослые,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P01,Студенты и взрослые,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P01,Студенты и взрослые,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P01,Компании,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P01,Компании,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P01,Компании,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P01,Компании,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P01,Компании,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P01,Компании,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P01,Компании,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P01,Компании,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P25,Школьники,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P25,Школьники,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P25,Школьники,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P25,Школьники,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P25,Школьники,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P25,Школьники,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P25,Школьники,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P25,Школьники,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P25,Студенты и взрослые,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P25,Студенты и взрослые,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P25,Студенты и взрослые,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P25,Студенты и взрослые,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P25,Студенты и взрослые,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P25,Студенты и взрослые,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P25,Студенты и взрослые,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P25,Студенты и взрослые,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P25,Компании,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P25,Компании,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P25,Компании,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P25,Компании,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P25,Компании,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P25,Компании,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P25,Компании,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P25,Компании,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P26,Школьники,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P26,Школьники,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P26,Школьники,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P26,Школьники,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P26,Школьники,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P26,Школьники,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P26,Школьники,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P26,Школьники,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P26,Студенты и взрослые,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P26,Студенты и взрослые,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P26,Студенты и взрослые,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P26,Студенты и взрослые,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P26,Студенты и взрослые,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P26,Студенты и взрослые,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P26,Студенты и взрослые,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P26,Студенты и взрослые,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P26,Компании,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P26,Компании,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P26,Компании,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P26,Компании,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P26,Компании,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P26,Компании,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P26,Компании,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P26,Компании,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P27,Школьники,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P27,Школьники,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P27,Школьники,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P27,Школьники,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P27,Школьники,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P27,Школьники,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P27,Школьники,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P27,Школьники,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P27,Студенты и взрослые,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P27,Студенты и взрослые,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P27,Студенты и взрослые,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P27,Студенты и взрослые,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P27,Студенты и взрослые,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P27,Студенты и взрослые,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P27,Студенты и взрослые,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P27,Студенты и взрослые,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P27,Компании,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P27,Компании,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P27,Компании,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P27,Компании,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P27,Компании,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P27,Компании,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P27,Компании,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P27,Компании,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P28,Школьники,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P28,Школьники,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P28,Школьники,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P28,Школьники,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P28,Школьники,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P28,Школьники,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P28,Школьники,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P28,Школьники,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P28,Студенты и взрослые,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P28,Студенты и взрослые,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P28,Студенты и взрослые,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P28,Студенты и взрослые,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P28,Студенты и взрослые,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P28,Студенты и взрослые,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P28,Студенты и взрослые,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P28,Студенты и взрослые,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P28,Компании,Онлайн,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P28,Компании,Онлайн,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P28,Компании,Онлайн,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P28,Компании,Онлайн,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P28,Компании,Очно,demand,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P28,Компании,Очно,purchasing_power,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P28,Компании,Очно,industry_relevance,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки
+KG-BSK,P28,Компании,Очно,education_spending,,,,,,,,MISSING,Аналитик/PO; для demand — CRM/Wordstat; для education_spending — статистика/закупки

@@ -1,0 +1,10 @@
+offer_id,market_id,program_id,audience,format,provider,listed_price,price_basis,academic_hours,academic_hour_minutes,billing_periods,currency,source_url,observed_at,status
+DEMO-RU-OMS-P01-1,RU-OMS,P01,Школьники,Очно,Demo Edu A,29000,COURSE_PER_PERSON,32,45,1,RUB,,2026-11-10,DEMO
+DEMO-RU-OMS-P01-2,RU-OMS,P01,Школьники,Очно,Demo Edu B,32000,COURSE_PER_PERSON,32,45,1,RUB,,2026-11-10,DEMO
+DEMO-RU-OMS-P01-3,RU-OMS,P01,Школьники,Очно,Demo Edu C,35000,COURSE_PER_PERSON,32,45,1,RUB,,2026-11-10,DEMO
+DEMO-RU-MOW-P02-1,RU-MOW,P02,Студенты и взрослые,Онлайн,Demo Academy X,42000,COURSE_PER_PERSON,40,45,1,RUB,,2026-11-10,DEMO
+DEMO-RU-MOW-P02-2,RU-MOW,P02,Студенты и взрослые,Онлайн,Demo Academy Y,44000,COURSE_PER_PERSON,40,45,1,RUB,,2026-11-10,DEMO
+DEMO-RU-MOW-P02-3,RU-MOW,P02,Студенты и взрослые,Онлайн,Demo Academy Z,46000,COURSE_PER_PERSON,40,45,1,RUB,,2026-11-10,DEMO
+DEMO-KZ-ALA-P01-1,KZ-ALA,P01,Компании,Онлайн,Demo Corporate A,1300000,COURSE_PER_GROUP,24,45,1,KZT,,2026-11-10,DEMO
+DEMO-KZ-ALA-P01-2,KZ-ALA,P01,Компании,Онлайн,Demo Corporate B,1440000,COURSE_PER_GROUP,24,45,1,KZT,,2026-11-10,DEMO
+DEMO-KZ-ALA-P01-3,KZ-ALA,P01,Компании,Онлайн,Demo Corporate C,1550000,COURSE_PER_GROUP,24,45,1,KZT,,2026-11-10,DEMO

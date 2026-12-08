@@ -1,0 +1,30 @@
+﻿offer_id,source_table,program_id,segment,market_id,selection_note
+PUB26-PY-01,PUBLIC,python,Практические основы Python,,NATIONAL_REFERENCE
+PUB26-PY-02,PUBLIC,python,Практические основы Python,,NATIONAL_REFERENCE
+PUB26-DS-01,PUBLIC,ds,Краткий практический Data Science,,NATIONAL_REFERENCE
+PUB26-ML-01,PUBLIC,ml,Практический ML,,NATIONAL_REFERENCE
+PUB26-ML-02,PUBLIC,ml,Практический ML,,NATIONAL_REFERENCE
+PUB26-ML-03,PUBLIC,ml,Практический ML,,NATIONAL_REFERENCE
+PUB26-AI-01,PUBLIC,ai,Прикладной генеративный ИИ,,NATIONAL_REFERENCE
+PUB26-LX-01,PUBLIC,linux,Базовое администрирование Linux,,NATIONAL_REFERENCE
+PUB26-LX-02,PUBLIC,linux,Базовое администрирование Linux,,NATIONAL_REFERENCE
+PUB26-LX-04,PUBLIC,linux,Базовое администрирование Linux,,NATIONAL_REFERENCE
+PUB26-KZ-PY-01,PUBLIC,python,Практический Python,,NATIONAL_REFERENCE
+PUB26-KZ-DS-01,PUBLIC,ds,Data Science: профессиональная программа (161 ак. ч.),,NATIONAL_REFERENCE
+PUB26-KZ-ML-01,PUBLIC,ml,ML bootcamp (128 экв. ак. ч.),,NATIONAL_REFERENCE
+PUB26-KZ-AI-01,PUBLIC,ai,"Практическая работа с ИИ, модели и промпты",,SCENARIO_HOUR_UNIT
+PUB26-KZ-LX-01,PUBLIC,linux,Базовое администрирование Red Hat Linux,,SCENARIO_HOUR_UNIT
+WEB26-002,REGIONAL,ds,Краткий практический Data Science,moscow,CITY_AFFILIATED_ONLINE_REFERENCE
+WEB26-003,REGIONAL,ml,Практический ML,moscow,CITY_AFFILIATED_ONLINE_REFERENCE
+WEB26-006,REGIONAL,python,Практические основы Python,spb,CITY_AFFILIATED_ONLINE_REFERENCE
+WEB26-010,REGIONAL,ml,Практический ML,spb,CITY_AFFILIATED_ONLINE_REFERENCE
+WEB26-011,REGIONAL,ml,Практический ML,spb,CITY_AFFILIATED_ONLINE_REFERENCE
+WEB26-013,REGIONAL,linux,Базовое администрирование Linux,spb,CITY_AFFILIATED_ONLINE_REFERENCE
+WEB26-028,REGIONAL,ds,Python для анализа данных (вводный сегмент DS),ekaterinburg,CITY_AFFILIATED_ONLINE_REFERENCE
+WEB26-029,REGIONAL,python,Практические основы Python,nizhny_novgorod,CITY_AFFILIATED_ONLINE_REFERENCE
+MVP26-PY-MSK-01,SUPPLEMENTAL,python,Практические основы Python,moscow,CITY_AFFILIATED_ONLINE_REFERENCE
+MVP26-PY-EKB-01,SUPPLEMENTAL,python,Практические основы Python,ekaterinburg,CITY_AFFILIATED_ONLINE_REFERENCE
+V8-WEB-001,SUPPLEMENTAL,python,Практические основы Python,kazan,CITY_AFFILIATED_ONLINE_REFERENCE
+V8-WEB-002,SUPPLEMENTAL,ai,Прикладной генеративный ИИ,moscow,CITY_AFFILIATED_ONLINE_REFERENCE
+V8-WEB-003,SUPPLEMENTAL,linux,Базовое администрирование Linux,ekaterinburg,CITY_AFFILIATED_ONLINE_REFERENCE
+V8-WEB-041,SUPPLEMENTAL,ai,Прикладной генеративный ИИ,spb,CITY_AFFILIATED_ONLINE_REFERENCE

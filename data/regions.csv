@@ -1,0 +1,4 @@
+region_id,region_name,average_salary,population,price_limit,source,updated_at,data_status
+R001,Omsk,65000,1100000,32000,DEMO,2026-11-10,DEMO
+R002,Kazan,85000,1300000,42000,DEMO,2026-11-10,DEMO
+R003,Novosibirsk,80000,1600000,40000,DEMO,2026-11-10,DEMO

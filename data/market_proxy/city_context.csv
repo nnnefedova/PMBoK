@@ -1,0 +1,11 @@
+﻿market_id,country,population,population_date,population_source,population_source_type,it_vacancy_share,it_vacancy_scope,it_vacancy_period,it_vacancy_source,checked_at
+moscow,RU,13274300,2025-01-01,https://www.mojgorod.ru/cities/pop2025_1.html,SECONDARY_CITY_TABLE,39,Выборка 85 207 IT-вакансий России и СНГ,2025-07-09/2025-08-29,https://habr.com/ru/articles/943656/,2026-12-08
+spb,RU,5652900,2025-01-01,https://www.mojgorod.ru/cities/pop2025_1.html,SECONDARY_CITY_TABLE,10,Выборка 85 207 IT-вакансий России и СНГ,2025-07-09/2025-08-29,https://habr.com/ru/articles/943656/,2026-12-08
+novosibirsk,RU,1637300,2025-01-01,https://www.mojgorod.ru/cities/pop2025_1.html,SECONDARY_CITY_TABLE,2.2,Выборка 85 207 IT-вакансий России и СНГ,2025-07-09/2025-08-29,https://habr.com/ru/articles/943656/,2026-12-08
+ekaterinburg,RU,1548200,2025-01-01,https://www.mojgorod.ru/cities/pop2025_1.html,SECONDARY_CITY_TABLE,2.5,Выборка 85 207 IT-вакансий России и СНГ,2025-07-09/2025-08-29,https://habr.com/ru/articles/943656/,2026-12-08
+kazan,RU,1329800,2025-01-01,https://www.mojgorod.ru/cities/pop2025_1.html,SECONDARY_CITY_TABLE,2,Выборка 85 207 IT-вакансий России и СНГ,2025-07-09/2025-08-29,https://habr.com/ru/articles/943656/,2026-12-08
+krasnoyarsk,RU,1211800,2025-01-01,https://www.mojgorod.ru/cities/pop2025_1.html,SECONDARY_CITY_TABLE,,Выборка 85 207 IT-вакансий России и СНГ,2025-07-09/2025-08-29,,2026-12-08
+nizhny_novgorod,RU,1198200,2025-01-01,https://www.mojgorod.ru/cities/pop2025_1.html,SECONDARY_CITY_TABLE,,Выборка 85 207 IT-вакансий России и СНГ,2025-07-09/2025-08-29,,2026-12-08
+omsk,RU,1101400,2025-01-01,https://www.mojgorod.ru/cities/pop2025_1.html,SECONDARY_CITY_TABLE,,Выборка 85 207 IT-вакансий России и СНГ,2025-07-09/2025-08-29,,2026-12-08
+astana,KZ,1566566,2025-06-01,https://t.me/s/stat_gov_kz_official?before=2717,OFFICIAL_BNS_PUBLICATION,28.1,Все IT-вакансии hh.kz за 2025,2025,https://hh.kz/article/34221,2026-12-08
+almaty,KZ,2314929,2025-06-01,https://t.me/s/stat_gov_kz_official?before=2717,OFFICIAL_BNS_PUBLICATION,59.7,Все IT-вакансии hh.kz за 2025,2025,https://hh.kz/article/34221,2026-12-08

@@ -1,0 +1,2 @@
+﻿offer_id,market_id,program_id,audience,format,provider,listed_price,price_basis,academic_hours,academic_hour_minutes,billing_periods,currency,source_url,observed_at,status
+KONTUR-2025-BASE-PY,RU-MOW,P01,Студенты и взрослые,Онлайн,АНО ДПО Учебный центр СКБ Контур,51000,COURSE_PER_PERSON,54,45,,RUB,https://school.kontur.ru/Files/userfiles/file/price/1_%D0%9F%D1%80%D0%B0%D0%B9%D1%81_%D0%A8%D0%BA%D0%BE%D0%BB%D0%B0_2025-_.pdf#page=11,2025-06-10,VERIFIED
